@@ -66,6 +66,18 @@ blockquote small{display:block;color:var(--muted);margin-top:6px;font-size:13.5p
 .src{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;color:var(--accent);text-decoration:none;padding:6px 0;min-height:32px}
 .src:hover{text-decoration:underline}
 
+.raw{border-radius:var(--radius);padding:24px;background:linear-gradient(135deg,var(--glow),transparent 75%),var(--card);border:2px solid var(--accent);box-shadow:0 20px 50px -24px var(--glow);margin-bottom:18px}
+.raw-tag{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px}
+.raw h3{font-size:clamp(21px,2.8vw,27px);letter-spacing:-.015em;margin:12px 0 10px;line-height:1.2}
+.raw h3 u{text-decoration-color:var(--accent);text-decoration-thickness:3px;text-underline-offset:4px}
+.raw p{margin:0 0 10px;color:var(--muted);font-size:16px;max-width:860px}
+.raw p strong{color:var(--text)}
+.raw-links{display:flex;gap:18px;flex-wrap:wrap}
+.howto{list-style:none;counter-reset:h;margin:0 0 18px;padding:0;display:grid;gap:10px}
+.howto li{counter-increment:h;position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px 16px 64px;font-size:16px;color:var(--muted)}
+.howto li b{color:var(--text)}
+.howto li::before{content:counter(h);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:700;display:flex;align-items:center;justify-content:center}
+
 .pluses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
 @media (max-width:860px){ .pluses{grid-template-columns:1fr} }
 .plus{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
@@ -179,7 +191,7 @@ footer p{margin:6px 0}
   <nav class="toc reveal d3" aria-label="Содержание">
     <a href="#why-not">1. Почему не гели</a>
     <a href="#what-works">2. Что работает</a>
-    <a href="#tablets">3. Почему таблетки</a>
+    <a href="#tablets">3. Как пользоваться</a>
     <a href="#buy">Что купить</a>
     <a href="#gel">Если всё же гель</a>
     <a href="#compare">Сравнение</a>
@@ -237,36 +249,41 @@ footer p{margin:6px 0}
 <section id="tablets">
   <div class="sec-head">
     <div>
-      <h2 class="sec reveal"><span class="num">3.</span> Почему таблетки, а не капли</h2>
-      <p class="sub reveal d1">У жидкого гипохлорита есть слабое место: он со временем теряет силу.</p>
+      <h2 class="sec reveal"><span class="num">3.</span> Как пользоваться таблеткой</h2>
+      <p class="sub reveal d1">Clorin Salad — не моющее средство, а дезинфекция: таблетка уменьшает количество микробов на продуктах после мытья водой.</p>
     </div>
-    <img class="sticker"src="img/kotik.jpg" width="118" height="118" alt="Котик в теплице с салатом — «не забудь помыть салат»" title="Котик в теплице: «Be sure to wash lettuce before eating». Фото: Dwight Sipler, CC BY 2.0, Wikimedia Commons">
+    <img class="sticker" src="img/kotik.jpg" width="118" height="118" alt="Котик в теплице с салатом — «не забудь помыть салат»" title="Котик в теплице: «Be sure to wash lettuce before eating». Фото: Dwight Sipler, CC BY 2.0, Wikimedia Commons">
   </div>
 
-  <div class="box reveal d1">
-    <h3><span class="org">Институт Адольфо Лутца</span></h3>
-    <p>Специалисты института проверили три жидких средства на основе гипохлорита для овощей и фруктов. У одного хлора было меньше, чем на этикетке (2,0% вместо 2,5%). Вывод: <strong>действующее вещество «очень нестабильно и может упасть до неудовлетворительных значений даже в пределах срока годности»</strong>, поэтому обеззараживание может оказаться под угрозой из-за качества продукта.</p>
-    <p class="fine">Bol Inst Adolfo Lutz. 2011; 21(2):43-44. Анализы проводились в пределах срока годности (6 месяцев).</p>
-    <a class="src" href="https://periodicos.saude.sp.gov.br/BIAL/article/download/40005/37697/44789" target="_blank" rel="noopener">periodicos.saude.sp.gov.br — статья (PDF) ↗</a>
+  <div class="raw reveal d1">
+    <div class="raw-tag">Для чего она</div>
+    <h3>Таблетка нужна для того, что вы едите <u>сырым</u></h3>
+    <p>Салат и зелень, ягоды, помидоры, огурцы в нарезку, фрукты, которые едите с кожурой. Anvisa подчёркивает: дезинфекция особенно важна, <strong>когда продукты едят сырыми</strong>, потому что на них могут быть микробы из почвы и воды, способные вызвать болезнь.</p>
+    <p>То, что будете варить, жарить или запекать, достаточно хорошо промыть водой: по данным FDA, тщательная термообработка убивает вредные бактерии.</p>
+    <div class="raw-links">
+      <a class="src" href="https://www.gov.br/anvisa/en/updates/to-disinfect-produce-use-water-and-a-proper-solution-specifically-designed-for-food" target="_blank" rel="noopener">Anvisa ↗</a>
+      <a class="src" href="https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely" target="_blank" rel="noopener">FDA ↗</a>
+    </div>
   </div>
 
-  <div class="pluses">
-    <div class="plus reveal d1">
-      <div class="ic">Плюс 1</div>
-      <h3>Сила сохраняется дольше</h3>
-      <p>Сухая таблетка стабильнее жидкости, которая постепенно выдыхается. Для дихлоризоцианурата натрия в научной статье указан срок хранения <strong>5 лет</strong> и устойчивость к солнечному свету. У Clorin Salad на упаковке — 3 года.</p>
-      <a class="src" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2912590/" target="_blank" rel="noopener">PMC (NIH) — статья ↗</a>
+  <ol class="howto">
+    <li class="reveal d1"><b>Промойте водой.</b> Уберите испорченные места и промойте продукты под проточной водой, чтобы смыть землю и видимую грязь. Твёрдые овощи и фрукты (огурцы, дыни) потрите чистой щёткой. Таблетка не снимает грязь и воск, она работает уже по чистой поверхности.</li>
+    <li class="reveal d2"><b>Разведите прямо перед замачиванием.</b> Налейте 2 литра воды в чистую миску или таз и бросьте 1 таблетку. Таблетка шипучая, подождите, пока она растворится.</li>
+    <li class="reveal d2"><b>Замочите.</b> Погрузите продукты в раствор полностью. В описании на Consulta Remédios указано около 15 минут, на новой упаковке на Amazon — 5 минут. Ориентируйтесь на свою пачку.</li>
+    <li class="reveal d3"><b>Выньте и вылейте раствор.</b> Он рассчитан на одно замачивание, производитель велит его вылить.</li>
+    <li class="reveal d3"><b>Ополосните.</b> Производитель пишет, что ополаскивать не обязательно. Anvisa советует после замачивания ополоснуть чистой водой.</li>
+    <li class="reveal d4"><b>Обсушите.</b> Хорошо обсушите продукты, прежде чем убрать их в холодильник.</li>
+  </ol>
+
+  <div class="two">
+    <div class="box reveal d1">
+      <h3><span class="org">Почему не разводить заранее</span></h3>
+      <p>Готовый раствор теряет хлор. В исследовании растворов этого же вещества при 25–35 °C раствор держался не больше <strong>2 дней</strong> в лабораторных условиях, а при 40 °C, по расчёту, — <strong>меньше часа</strong>. Поэтому таблетку лучше класть в воду прямо перед использованием.</p>
+      <a class="src" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4887112/" target="_blank" rel="noopener">PMC (NIH) — исследование 2016 года ↗</a>
     </div>
-    <div class="plus reveal d2">
-      <div class="ic">Плюс 2</div>
-      <h3>Доза точная</h3>
-      <p>У Clorin Salad 1 таблетка на 2 литра воды. Не нужно отмерять капли или ложки — ошибиться с концентрацией сложнее.</p>
-      <a class="src" href="https://consultaremedios.com.br/clor-in-salad-higienizador-bactericida-de-alimentos/p" target="_blank" rel="noopener">consultaremedios.com.br ↗</a>
-    </div>
-    <div class="plus reveal d3">
-      <div class="ic">Плюс 3</div>
-      <h3>Состав простой</h3>
-      <p>Дихлоризоцианурат натрия (40,8% активного хлора) и вспомогательные вещества. Это действующее вещество из списка Anvisa. Есть знак IBD — можно для органических продуктов.</p>
+    <div class="box reveal d2">
+      <h3><span class="org">Предупреждения производителя</span></h3>
+      <p>1 таблетка на 2 литра — доза с упаковки, держитесь её. Не глотать. Хранить в сухом проветриваемом месте, подальше от детей и животных. При попадании в глаза промыть большим количеством воды, при раздражении прекратить использование и обратиться к врачу.</p>
       <a class="src" href="https://consultaremedios.com.br/clor-in-salad-higienizador-bactericida-de-alimentos/p" target="_blank" rel="noopener">consultaremedios.com.br ↗</a>
     </div>
   </div>
