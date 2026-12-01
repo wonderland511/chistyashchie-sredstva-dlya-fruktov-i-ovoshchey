@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="color-scheme" content="dark light">
+<title>Как правильно мыть фрукты и овощи — и почему таблетки</title>
+<style>
+:root{
+  --bg:#0b0c0b; --bg2:#151716; --card:#1a1c1b; --line:#2b2f2c; --text:#f5f5f7; --muted:#a1a6a3;
+  --accent:#34c759; --accent-ink:#04210d; --good:#30d158; --bad:#ff6961; --warn:#ffd60a; --photo:#ffffff;
+  --glow:rgba(52,199,89,.14); --radius:22px;
+}
+@media (prefers-color-scheme: light){
+  :root{ --bg:#f5f6f5; --bg2:#eceeec; --card:#ffffff; --line:#e2e5e2; --text:#1d1d1f; --muted:#6a6f6c;
+    --accent:#1d7a3a; --accent-ink:#ffffff; --good:#1d7a3a; --bad:#c9342a; --warn:#8a6100; --glow:rgba(29,122,58,.08); }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+@keyframes fadeInUp{ from{opacity:0;transform:translateY(16px);} to{opacity:1;transform:translateY(0);} }
+.reveal{animation:fadeInUp .6s ease-out both}
+.reveal.d1{animation-delay:.08s}.reveal.d2{animation-delay:.16s}.reveal.d3{animation-delay:.24s}.reveal.d4{animation-delay:.32s}
+@media (prefers-reduced-motion: reduce){ .reveal{animation:none;opacity:1;transform:none} }
+
+header.hero{padding:60px 0 12px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-.025em;margin:12px 0 14px;font-weight:700}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:780px;margin:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.toc a{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:10px 16px;font-size:15px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;transition:border-color .2s}
+.toc a:hover{border-color:var(--accent)}
+
+/* Короткий ответ — 3 шага */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+@media (max-width:760px){ .steps{grid-template-columns:1fr} }
+.step{background:linear-gradient(135deg,var(--glow),transparent 70%),var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.step .n{width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:17px}
+.step h3{margin:12px 0 6px;font-size:19px;letter-spacing:-.01em}
+.step p{margin:0;color:var(--muted);font-size:15.5px}
+
+section{padding:48px 0 8px;scroll-margin-top:12px}
+h2.sec{font-size:clamp(26px,3.6vw,36px);letter-spacing:-.02em;margin:0 0 6px;line-height:1.15}
+.num{color:var(--accent)}
+.sub{color:var(--muted);margin:0 0 22px;max-width:780px}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.sticker{width:118px;height:118px;flex:0 0 auto;border-radius:50%;border:4px solid #fff;box-shadow:0 8px 24px rgba(0,0,0,.35);object-fit:cover;object-position:60% 30%;transform:rotate(7deg);margin-top:-6px}
+@media (max-width:620px){ .sticker{width:86px;height:86px} }
+
+.prose{max-width:800px}
+.prose p{margin:0 0 14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 22px 18px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:760px){ .two{grid-template-columns:1fr} }
+.box h3{margin:0 0 8px;font-size:19px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+.box p{margin:0 0 10px;color:var(--muted);font-size:15.5px}
+.box p strong{color:var(--text)}
+.org{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);color:var(--muted)}
+blockquote{margin:12px 0;padding:12px 16px;border-left:3px solid var(--accent);background:var(--bg2);border-radius:0 12px 12px 0;font-size:15px;color:var(--text)}
+blockquote small{display:block;color:var(--muted);margin-top:6px;font-size:13.5px}
+.src{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;color:var(--accent);text-decoration:none;padding:6px 0;min-height:32px}
+.src:hover{text-decoration:underline}
+
+.pluses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+@media (max-width:860px){ .pluses{grid-template-columns:1fr} }
+.plus{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.plus .ic{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.05em;text-transform:uppercase}
+.plus h3{margin:6px 0 8px;font-size:19px;letter-spacing:-.01em}
+.plus p{margin:0 0 8px;color:var(--muted);font-size:15.5px}
+
+/* Карточки товаров */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+@media (max-width:760px){ .grid{grid-template-columns:1fr} }
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;position:relative}
+.card.top{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 20px 50px -20px var(--glow)}
+.card.wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+@media (max-width:860px){ .card.wide{grid-template-columns:1fr} }
+.card .body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.badge{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px;width:max-content}
+.badge.alt{background:var(--bg2);color:var(--text);border:1px solid var(--line)}
+.card h3{margin:0;font-size:22px;letter-spacing:-.015em;line-height:1.2}
+.desc{margin:0;color:var(--muted);font-size:15.5px}
+.tagrow{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.tag.ok{color:var(--good);border-color:color-mix(in srgb,var(--good) 40%,transparent)}
+.tag.warn{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 45%,transparent)}
+.tag.bad{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,transparent)}
+.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.prices.p2{grid-template-columns:1fr 1fr}
+@media (max-width:420px){ .prices{grid-template-columns:1fr 1fr} }
+.pbox{background:var(--bg2);border-radius:14px;padding:10px 12px;text-decoration:none;display:block;border:1px solid transparent;transition:border-color .2s}
+a.pbox:hover{border-color:var(--accent)}
+.pbox small{display:block;color:var(--muted);font-size:12px;line-height:1.35}
+.pbox b{font-size:21px;letter-spacing:-.02em;display:block;line-height:1.25;margin-top:2px}
+.pbox span{font-size:13px;color:var(--muted);display:block}
+.pbox.main{background:var(--glow);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 35%,transparent)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px;margin:0}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:520px){ .pc{grid-template-columns:1fr} }
+.pc h4{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+.pc .pl h4{color:var(--good)} .pc .mi h4{color:var(--bad)}
+.pc ul{margin:0;padding:0;list-style:none}
+.pc li{position:relative;padding-left:20px;margin:5px 0;font-size:15px;line-height:1.45}
+.pc .pl li::before{content:"+";position:absolute;left:2px;color:var(--good);font-weight:700}
+.pc .mi li::before{content:"−";position:absolute;left:2px;color:var(--bad);font-weight:700}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 20px;border-radius:14px;font-weight:600;text-decoration:none;font-size:16px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);flex:1 1 auto;transition:filter .2s,border-color .2s}
+.btn:hover{filter:brightness(1.08)}
+.btn.alt{background:var(--bg2);color:var(--text);border-color:var(--line)}
+.btn.alt:hover{border-color:var(--accent)}
+.btn:focus-visible,.cbtn:focus-visible,.lb button:focus-visible,.slide:focus-visible,.track:focus-visible,.toc a:focus-visible,.pbox:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.fine{font-size:13px;color:var(--muted);margin:0}
+
+.warnbox{border-radius:var(--radius);padding:20px 22px;background:linear-gradient(135deg,color-mix(in srgb,var(--warn) 14%,transparent),transparent 70%),var(--card);border:1px solid color-mix(in srgb,var(--warn) 35%,var(--line));margin-bottom:20px}
+.warnbox h3{margin:0 0 8px;font-size:18px}
+.warnbox p{margin:0 0 8px;font-size:15.5px;color:var(--muted)}
+.warnbox p strong{color:var(--text)}
+
+.car{position:relative;background:var(--photo)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+@media (min-width:861px){
+  .card.wide .car{min-width:0}
+  .card.wide .track{position:absolute;inset:0}
+  .card.wide .slide{aspect-ratio:auto;height:100%;padding:16px}
+}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;border:0;background:transparent;padding:0;cursor:zoom-in}
+.slide img{width:100%;height:100%;object-fit:contain;display:block}
+.cbtn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.cbtn.prev{left:10px}.cbtn.next{right:10px}
+.counter,.zoomhint{position:absolute;bottom:12px;background:rgba(0,0,0,.6);color:#fff;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px}
+.counter{right:12px}.zoomhint{left:12px;font-weight:500}
+
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:15px}
+th,td{padding:13px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:var(--bg2)}
+thead th.hl{color:var(--accent)}
+tbody th{font-weight:600;color:var(--muted)}
+tr:last-child td,tr:last-child th{border-bottom:0}
+td.hl{background:var(--glow)}
+td a{color:var(--accent);font-weight:600}
+@media (max-width:520px){ table{font-size:13.5px;min-width:640px} th,td{padding:11px 10px} tbody th{width:118px;position:sticky;left:0;background:var(--card);z-index:1} }
+.ok{color:var(--good);font-weight:600}.no{color:var(--bad);font-weight:600}.wr{color:var(--warn);font-weight:600}
+
+.srcs{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:10px}
+.srcs li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 14px 52px;position:relative;font-size:15px}
+.srcs li::before{content:counter(s);position:absolute;left:14px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--bg2);border:1px solid var(--line);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;color:var(--accent)}
+.srcs a{color:var(--accent);font-weight:600;word-break:break-word}
+.srcs span{display:block;color:var(--muted);font-size:14px;margin-top:2px}
+
+.lb{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center}
+.lb.open{display:flex}
+.lb figure{margin:0;max-width:min(92vw,960px);max-height:86vh;display:flex;flex-direction:column;align-items:center;gap:10px}
+.lb img{max-width:100%;max-height:78vh;object-fit:contain;background:#fff;border-radius:14px}
+.lb figcaption{color:#ddd;font-size:14px}
+.lb button{position:absolute;border:0;background:rgba(255,255,255,.14);color:#fff;width:52px;height:52px;border-radius:50%;font-size:26px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.lb .x{top:16px;right:16px}.lb .l{left:16px;top:50%;transform:translateY(-50%)}.lb .r{right:16px;top:50%;transform:translateY(-50%)}
+@media (max-width:520px){ .lb .l{left:6px}.lb .r{right:6px} .lb button{width:44px;height:44px} }
+
+main{padding-bottom:64px}
+footer{padding:36px 0 60px;color:var(--muted);font-size:13.5px}
+footer p{margin:6px 0}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<header class="hero">
+  <div class="eyebrow reveal">Кухня · Бразилия · цены на 01.12.2026</div>
+  <h1 class="reveal d1">Как правильно мыть фрукты и&nbsp;овощи — и&nbsp;почему я&nbsp;выбираю таблетки</h1>
+  <p class="lead reveal d2">Почему гели и средство для посуды не дезинфицируют, что реально работает по данным FDA, Anvisa и бразильских исследований, и что купить — со ссылками и ценами в реалах.</p>
+  <nav class="toc reveal d3" aria-label="Содержание">
+    <a href="#why-not">1. Почему не гели</a>
+    <a href="#what-works">2. Что работает</a>
+    <a href="#tablets">3. Почему таблетки</a>
+    <a href="#buy">Что купить</a>
+    <a href="#gel">Если всё же гель</a>
+    <a href="#compare">Сравнение</a>
+    <a href="#sources">Источники</a>
+  </nav>
+
+  <div class="steps">
+    <div class="step reveal d2"><div class="n">1</div><h3>Промыть водой</h3><p>Убрать испорченные места, промыть под проточной водой. Твёрдые овощи и фрукты (дыня, огурец) — потереть чистой щёткой.</p></div>
+    <div class="step reveal d3"><div class="n">2</div><h3>Замочить в растворе</h3><p>1 таблетка Clorin Salad на 2 литра воды. Время — по инструкции на вашей упаковке (в описании — около 15 минут).</p></div>
+    <div class="step reveal d4"><div class="n">3</div><h3>Ополоснуть и обсушить</h3><p>Anvisa советует после замачивания тщательно ополоснуть, затем дать стечь или обсушить перед хранением.</p></div>
+  </div>
+</header>
+
+<!-- 1 -->
+<section id="why-not">
+  <h2 class="sec reveal"><span class="num">1.</span> Почему не гели, пенки и средства для посуды</h2>
+  <p class="sub reveal d1">Пену и гелевую текстуру дают моющие вещества (ПАВ). Их задача — снимать жир с поверхностей, а продукты для этого не предназначены.</p>
+  <div class="two">
+    <div class="box reveal d1">
+      <h3><span class="org">FDA · США</span></h3>
+      <p>Американское ведомство по безопасности продуктов <strong>не рекомендует мыть фрукты и овощи мылом, моющими средствами и специальными «средствами для овощей»</strong>. Кожура пористая и может впитать моющее средство даже после тщательного ополаскивания. Безопасность остатков таких средств не изучена, а их эффективность не проверялась.</p>
+      <blockquote>“Washing fruits and vegetables with soap, detergent, or commercial produce wash is not recommended. Produce is porous.”<small>Цитата со страницы FDA «Selecting and Serving Produce Safely»</small></blockquote>
+      <a class="src" href="https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely" target="_blank" rel="noopener">fda.gov — открыть источник ↗</a>
+    </div>
+    <div class="box reveal d2">
+      <h3><span class="org">Anvisa · Бразилия</span></h3>
+      <p>Бразильское ведомство говорит о том же: <strong>ни уксус, ни моющие средства не обладают доказанным противомикробным действием</strong>, которое могло бы заменить дезинфекторы для продуктов. К тому же моющее средство может оставлять остатки, особенно на продуктах с пористой поверхностью.</p>
+      <blockquote>“The use of vinegar or dish soap lacks proven antimicrobial efficacy for this purpose and can even change natural food taste.”<small>Anvisa, официальная новость от 13.11.2026</small></blockquote>
+      <a class="src" href="https://www.gov.br/anvisa/en/updates/to-disinfect-produce-use-water-and-a-proper-solution-specifically-designed-for-food" target="_blank" rel="noopener">gov.br/anvisa — открыть источник ↗</a>
+      <a class="src" href="https://m.imirante.com/noticias/brasil/2026/11/13/anvisa-alerta-uso-vinagre-desinfetar-alimentos" target="_blank" rel="noopener">imirante.com — пересказ на португальском ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section id="what-works">
+  <h2 class="sec reveal"><span class="num">2.</span> Что работает лучше: хлор в небольшой концентрации</h2>
+  <p class="sub reveal d1">Для продуктов, которые едят сырыми, нужна отдельная дезинфекция — не мытьё, а замачивание в разрешённом растворе.</p>
+  <div class="two">
+    <div class="box reveal d1">
+      <h3><span class="org">Исследование · Unicesumar</span></h3>
+      <p>Сравнивали два способа: <strong>мытьё водой с мылом и раствор гипохлорита натрия</strong>. Проверяли виноград, груши, яблоки, гуаву, помидоры и салат из магазинов Вотупоранги (штат Сан-Паулу) на кишечные палочки (колиформы). <strong>Гипохлорит натрия оказался эффективнее.</strong></p>
+      <p class="fine">Журнал «Saúde e Pesquisa» (Unicesumar). Вывод взят из аннотации статьи.</p>
+      <a class="src" href="https://periodicos.unicesumar.edu.br/index.php/saudpesq/article/download/1923/1385" target="_blank" rel="noopener">periodicos.unicesumar.edu.br — статья ↗</a>
+    </div>
+    <div class="box reveal d2">
+      <h3><span class="org">Правила Anvisa</span></h3>
+      <p>Средства для дезинфекции фруктов и овощей <strong>должны быть зарегистрированы</strong>, а на этикетке — доза и время замачивания. В составе разрешены <strong>только три действующих вещества</strong>:</p>
+      <p>• дихлоризоциануровая кислота и её соли натрия и калия — <strong>это и есть таблетки</strong>;<br>• гипохлорит кальция;<br>• гипохлорит натрия (жидкий «хлор», água sanitária для продуктов).</p>
+      <a class="src" href="https://www.gov.br/anvisa/en/updates/to-disinfect-produce-use-water-and-a-proper-solution-specifically-designed-for-food" target="_blank" rel="noopener">gov.br/anvisa — раздел «Safe Kitchen» ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section id="tablets">
+  <div class="sec-head">
+    <div>
+      <h2 class="sec reveal"><span class="num">3.</span> Почему таблетки, а не капли</h2>
+      <p class="sub reveal d1">У жидкого гипохлорита есть слабое место: он со временем теряет силу.</p>
+    </div>
+    <img class="sticker"src="img/kotik.jpg" width="118" height="118" alt="Котик в теплице с салатом — «не забудь помыть салат»" title="Котик в теплице: «Be sure to wash lettuce before eating». Фото: Dwight Sipler, CC BY 2.0, Wikimedia Commons">
+  </div>
+
+  <div class="box reveal d1">
+    <h3><span class="org">Институт Адольфо Лутца</span></h3>
+    <p>Специалисты института проверили три жидких средства на основе гипохлорита для овощей и фруктов. У одного хлора было меньше, чем на этикетке (2,0% вместо 2,5%). Вывод: <strong>действующее вещество «очень нестабильно и может упасть до неудовлетворительных значений даже в пределах срока годности»</strong>, поэтому обеззараживание может оказаться под угрозой из-за качества продукта.</p>
+    <p class="fine">Bol Inst Adolfo Lutz. 2011; 21(2):43-44. Анализы проводились в пределах срока годности (6 месяцев).</p>
+    <a class="src" href="https://periodicos.saude.sp.gov.br/BIAL/article/download/40005/37697/44789" target="_blank" rel="noopener">periodicos.saude.sp.gov.br — статья (PDF) ↗</a>
+  </div>
+
+  <div class="pluses">
+    <div class="plus reveal d1">
+      <div class="ic">Плюс 1</div>
+      <h3>Сила сохраняется дольше</h3>
+      <p>Сухая таблетка стабильнее жидкости, которая постепенно выдыхается. Для дихлоризоцианурата натрия в научной статье указан срок хранения <strong>5 лет</strong> и устойчивость к солнечному свету. У Clorin Salad на упаковке — 3 года.</p>
+      <a class="src" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2912590/" target="_blank" rel="noopener">PMC (NIH) — статья ↗</a>
+    </div>
+    <div class="plus reveal d2">
+      <div class="ic">Плюс 2</div>
+      <h3>Доза точная</h3>
+      <p>У Clorin Salad 1 таблетка на 2 литра воды. Не нужно отмерять капли или ложки — ошибиться с концентрацией сложнее.</p>
+      <a class="src" href="https://consultaremedios.com.br/clor-in-salad-higienizador-bactericida-de-alimentos/p" target="_blank" rel="noopener">consultaremedios.com.br ↗</a>
+    </div>
+    <div class="plus reveal d3">
+      <div class="ic">Плюс 3</div>
+      <h3>Состав простой</h3>
+      <p>Дихлоризоцианурат натрия (40,8% активного хлора) и вспомогательные вещества. Это действующее вещество из списка Anvisa. Есть знак IBD — можно для органических продуктов.</p>
+      <a class="src" href="https://consultaremedios.com.br/clor-in-salad-higienizador-bactericida-de-alimentos/p" target="_blank" rel="noopener">consultaremedios.com.br ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- Купить -->
+<section id="buy">
+  <h2 class="sec reveal">Что купить: таблетки Clorin Salad</h2>
+  <p class="sub reveal d1">Одна таблетка = одно замачивание в 2 литрах воды. Цены на Amazon.com.br проверены 01.12.2026.</p>
+
+  <article class="card wide top reveal d1" data-name="Clorin Salad">
+    <div class="car">
+      <div class="track">
+        <button class="slide" type="button" aria-label="Увеличить фото 1"><img src="img/clorin-1.jpg" alt="Пачка Clorin Salad, 20 таблеток, на фоне овощей" width="990" height="744" referrerpolicy="no-referrer"></button>
+        <button class="slide" type="button" aria-label="Увеличить фото 2"><img src="img/clorin-2.jpg" alt="Clorin Salad: технические характеристики — дихлоризоцианурат натрия, 40,8% активного хлора" loading="lazy" width="1200" height="1200" referrerpolicy="no-referrer"></button>
+        <button class="slide" type="button" aria-label="Увеличить фото 3"><img src="img/clorin-3.jpg" alt="Clorin Salad: способ применения — 1 таблетка на 2 литра" loading="lazy" width="1200" height="1153" referrerpolicy="no-referrer"></button>
+        <button class="slide" type="button" aria-label="Увеличить фото 4"><img src="img/clorin-4.jpg" alt="Clorin Salad: три пачки" loading="lazy" width="1200" height="1200" referrerpolicy="no-referrer"></button>
+      </div>
+    </div>
+    <div class="body">
+      <span class="badge">★ Мой выбор</span>
+      <h3>Clorin Salad — таблетки для дезинфекции фруктов, овощей и зелени</h3>
+      <div class="tagrow">
+        <span class="tag ok">В списке Anvisa</span><span class="tag ok">1 таблетка = 2 л</span><span class="tag ok">Для органики (IBD)</span><span class="tag">Без вкуса и запаха</span>
+      </div>
+      <div class="prices">
+        <a class="pbox main" href="https://www.amazon.com.br/dp/B0CMFSC6J1" target="_blank" rel="noopener"><small>20 таблеток · Amazon</small><b>R$ 13,59</b><span>≈ $2,45 · R$ 0,68/шт.</span></a>
+        <a class="pbox" href="https://www.amazon.com.br/dp/B0GMK8HFGN" target="_blank" rel="noopener"><small>60 таблеток · Amazon</small><b>R$ 40,75</b><span>≈ $7,34 · R$ 0,68/шт.</span></a>
+        <a class="pbox" href="https://www.amazon.com.br/dp/B0GXWB7TXT" target="_blank" rel="noopener"><small>120 таблеток · Amazon</small><b>R$ 85,40</b><span>≈ $15,39 · R$ 0,71/шт.</span></a>
+      </div>
+      <dl class="kv">
+        <dt>Состав</dt><dd>Дихлоризоцианурат натрия (Dicloro-S-Triazinetriona de Sódio), 40,8% активного хлора</dd>
+        <dt>Как</dt><dd>Промыть водой → 1 таблетка на 2 л → замочить → ополоснуть</dd>
+        <dt>Время</dt><dd>В описании на Consulta Remédios — около 15 минут; на новой упаковке (фото Amazon) — «теперь всего 5 минут». Ориентируйтесь на свою пачку.</dd>
+        <dt>Отзывы</dt><dd>20 шт.: ★ 4,6 (25 оценок), продаёт Amazon.com.br, в наличии</dd>
+      </dl>
+      <div class="pc">
+        <div class="pl"><h4>Плюсы</h4><ul><li>Разрешённое Anvisa действующее вещество</li><li>Точная доза, не нужно отмерять</li><li>Хранится дольше жидкости</li><li>Меньше R$ 1 за замачивание</li></ul></div>
+        <div class="mi"><h4>Минусы</h4><ul><li>Нужно ждать, пока таблетка растворится и продукты постоят в растворе</li><li>Не снимает воск — для этого щётка и вода</li></ul></div>
+      </div>
+      <div class="btns">
+        <a class="btn" href="https://www.amazon.com.br/dp/B0CMFSC6J1" target="_blank" rel="noopener">Amazon · 20 шт. за R$ 13,59</a>
+        <a class="btn alt" href="https://www.mercadolivre.com.br/clorin-salada-higienizador-de-verduras-frutas-e-legumes/p/MLB28566474" target="_blank" rel="noopener">Mercado Livre (ваша ссылка)</a>
+      </div>
+      <p class="fine">Цену на Mercado Livre проверить не удалось: сайт блокирует автоматический доступ, посмотрите её по ссылке. На Consulta Remédios товара 01.12.2026 не было в наличии.</p>
+    </div>
+  </article>
+</section>
+
+<!-- Гель -->
+<section id="gel">
+  <h2 class="sec reveal">Если всё же нужен гель</h2>
+  <p class="sub reveal d1">Два самых чистых по составу геля на растительной основе с iHerb Бразилия. Цены проверены 01.12.2026, без учёта доставки.</p>
+
+  <div class="warnbox reveal d1">
+    <h3>Честно: что гель может и чего не может</h3>
+    <p>Оба геля — <strong>на мягких растительных ПАВ</strong> (глюкозидах из кукурузы и кокоса). Это именно те «средства для мытья овощей», которые FDA не рекомендует, и их действующих веществ <strong>нет в списке Anvisa</strong>. Значит, они <strong>не дезинфицируют</strong>.</p>
+    <p>Гель подойдёт, чтобы снять воск, жир и грязь с кожуры. После него всё равно хорошо смыть водой, а для того, что едите сырым, — замочить в растворе таблетки.</p>
+  </div>
+
+  <div class="grid">
+    <article class="card reveal d1" data-name="Koala Eco">
+      <div class="car">
+        <div class="track">
+          <button class="slide" type="button" aria-label="Увеличить фото 1"><img src="img/koala-1.jpg" alt="Koala Eco Fruit &amp; Vegetable Wash, 500 мл, лицевая сторона" loading="lazy" width="1000" height="1000" referrerpolicy="no-referrer"></button>
+          <button class="slide" type="button" aria-label="Увеличить фото 2"><img src="img/koala-2.jpg" alt="Koala Eco Fruit &amp; Vegetable Wash, 500 мл, обратная сторона с составом" loading="lazy" width="1000" height="1000" referrerpolicy="no-referrer"></button>
+        </div>
+      </div>
+      <div class="body">
+        <span class="badge alt">Самый короткий состав</span>
+        <h3>Koala Eco Natural Fruit &amp; Vegetable Wash, мандарин, 500 мл</h3>
+        <div class="tagrow"><span class="tag ok">4 ингредиента</span><span class="tag ok">Vegan</span><span class="tag">Сделано в США</span><span class="tag warn">Осталось 3 шт.</span></div>
+        <div class="prices p2">
+          <a class="pbox main" href="https://br.iherb.com/pr/koala-eco-natural-fruit-vegetable-wash-australian-mandarin-essential-oil-16-9-fl-oz-500-ml/154951" target="_blank" rel="noopener"><small>500 мл · iHerb Бразилия</small><b>R$ 81,16</b><span>≈ $14,62</span></a>
+          <div class="pbox"><small>Оценка на iHerb</small><b>★ 4,7</b><span>86 оценок</span></div>
+        </div>
+        <dl class="kv">
+          <dt>Состав</dt><dd>Очищенная вода, алкилполиглюкозиды (растительные ПАВ), эфирное масло мандарина, бензоат натрия (пищевой консервант)</dd>
+          <dt>Как</dt><dd>2–3 капли на полстакана холодной воды, помыть, затем ополоснуть чистой водой</dd>
+        </dl>
+        <div class="pc">
+          <div class="pl"><h4>Плюсы</h4><ul><li>Самый короткий состав</li><li>Очень экономный расход</li></ul></div>
+          <div class="mi"><h4>Минусы</h4><ul><li>Не дезинфицирует</li><li>Дороже за литр</li></ul></div>
+        </div>
+        <div class="btns"><a class="btn" href="https://br.iherb.com/pr/koala-eco-natural-fruit-vegetable-wash-australian-mandarin-essential-oil-16-9-fl-oz-500-ml/154951" target="_blank" rel="noopener">iHerb · R$ 81,16</a></div>
+      </div>
+    </article>
+
+    <article class="card reveal d2" data-name="Citrus Magic Veggie Wash">
+      <div class="car">
+        <div class="track">
+          <button class="slide" type="button" aria-label="Увеличить фото 1"><img src="img/citrus-1.jpg" alt="Citrus Magic Veggie Wash, запасная упаковка 946 мл, лицевая сторона" loading="lazy" width="1000" height="1000" referrerpolicy="no-referrer"></button>
+          <button class="slide" type="button" aria-label="Увеличить фото 2"><img src="img/citrus-2.jpg" alt="Citrus Magic Veggie Wash, 946 мл, обратная сторона с инструкцией" loading="lazy" width="1000" height="1000" referrerpolicy="no-referrer"></button>
+        </div>
+      </div>
+      <div class="body">
+        <span class="badge alt">Больше всего отзывов</span>
+        <h3>Citrus Magic Veggie Wash, запасная упаковка, 946 мл</h3>
+        <div class="tagrow"><span class="tag ok">Есть органические масла</span><span class="tag">№ 4 в категории</span><span class="tag warn">Без распылителя</span><span class="tag warn">Раздражает глаза</span></div>
+        <div class="prices p2">
+          <a class="pbox main" href="https://br.iherb.com/pr/citrus-magic-veggie-wash-fruit-and-vegetable-wash-refill-32-fl-oz-946-ml/50503" target="_blank" rel="noopener"><small>946 мл · iHerb Бразилия</small><b>R$ 120,32</b><span>≈ $21,68 · есть 473 мл за R$ 73,92</span></a>
+          <div class="pbox"><small>Оценка на iHerb</small><b>★ 4,7</b><span>12 064 оценки</span></div>
+        </div>
+        <dl class="kv">
+          <dt>Состав</dt><dd>Вода, глицерин, олеиновая кислота, децил- и лаурилглюкозид, d-лимонен (аллерген), органическое масло цедры апельсина, подсолнечное масло, экстракт розмарина, сорбат калия, гидроксид калия</dd>
+          <dt>Как</dt><dd>Твёрдые: обильно нанести, потереть 30 сек, смыть. Зелень: ¼ стакана (≈ 59 мл) в миску воды, 30 сек, смыть</dd>
+        </dl>
+        <div class="pc">
+          <div class="pl"><h4>Плюсы</h4><ul><li>Тысячи отзывов, проверен временем</li><li>Большой объём</li></ul></div>
+          <div class="mi"><h4>Минусы</h4><ul><li>Не дезинфицирует</li><li>Состав длиннее, есть аллерген d-лимонен</li><li>≈ R$ 7,52 за замачивание зелени</li></ul></div>
+        </div>
+        <div class="btns"><a class="btn" href="https://br.iherb.com/pr/citrus-magic-veggie-wash-fruit-and-vegetable-wash-refill-32-fl-oz-946-ml/50503" target="_blank" rel="noopener">iHerb · R$ 120,32</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Сравнение -->
+<section id="compare">
+  <h2 class="sec reveal">Сравнение</h2>
+  <p class="sub reveal d1">На телефоне таблицу можно прокрутить вбок.</p>
+  <div class="tbl-wrap reveal d2">
+    <table>
+      <thead><tr><th></th><th class="hl">Clorin Salad ★</th><th>Koala Eco</th><th>Citrus Magic</th></tr></thead>
+      <tbody>
+        <tr><th>Тип</th><td class="hl">Таблетки</td><td>Гель</td><td>Гель (запаска)</td></tr>
+        <tr><th>Действует за счёт</th><td class="hl">Дихлоризоцианурат натрия (хлор)</td><td>Алкилполиглюкозиды (ПАВ)</td><td>Децил- и лаурилглюкозид (ПАВ)</td></tr>
+        <tr><th>Дезинфицирует</th><td class="hl"><span class="ok">Да — вещество из списка Anvisa</span></td><td><span class="no">Нет</span> — моет</td><td><span class="no">Нет</span> — моет</td></tr>
+        <tr><th>Позиция FDA</th><td class="hl">—</td><td><span class="wr">Не рекомендует такие средства</span></td><td><span class="wr">Не рекомендует такие средства</span></td></tr>
+        <tr><th>Цена</th><td class="hl"><b>R$ 13,59</b> / 20 шт. (≈ $2,45)</td><td><b>R$ 81,16</b> / 500 мл (≈ $14,62)</td><td><b>R$ 120,32</b> / 946 мл (≈ $21,68)</td></tr>
+        <tr><th>Одно замачивание</th><td class="hl"><b>≈ R$ 0,68</b> (≈ $0,12) на 2 л</td><td>2–3 капли — очень дёшево, точно не посчитать</td><td>≈ R$ 7,52 (≈ $1,36) — ¼ стакана</td></tr>
+        <tr><th>Оценки</th><td class="hl">★ 4,6 · 25 (Amazon)</td><td>★ 4,7 · 86 (iHerb)</td><td>★ 4,7 · 12 064 (iHerb)</td></tr>
+        <tr><th>Где</th><td class="hl"><a href="https://www.amazon.com.br/dp/B0CMFSC6J1" target="_blank" rel="noopener">Amazon</a> · <a href="https://www.mercadolivre.com.br/clorin-salada-higienizador-de-verduras-frutas-e-legumes/p/MLB28566474" target="_blank" rel="noopener">Mercado Livre</a></td><td><a href="https://br.iherb.com/pr/koala-eco-natural-fruit-vegetable-wash-australian-mandarin-essential-oil-16-9-fl-oz-500-ml/154951" target="_blank" rel="noopener">iHerb</a></td><td><a href="https://br.iherb.com/pr/citrus-magic-veggie-wash-fruit-and-vegetable-wash-refill-32-fl-oz-946-ml/50503" target="_blank" rel="noopener">iHerb</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- Источники -->
+<section id="sources">
+  <h2 class="sec reveal">Источники</h2>
+  <p class="sub reveal d1">Все утверждения на странице можно проверить по этим ссылкам.</p>
+  <ol class="srcs reveal d2">
+    <li><a href="https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely" target="_blank" rel="noopener">FDA — Selecting and Serving Produce Safely</a><span>Мыло, моющие средства и «средства для овощей» не рекомендуются; кожура пористая.</span></li>
+    <li><a href="https://www.gov.br/anvisa/en/updates/to-disinfect-produce-use-water-and-a-proper-solution-specifically-designed-for-food" target="_blank" rel="noopener">Anvisa — Vinegar, dish soap or detergent DO NOT disinfect fruits and vegetables (13.11.2026)</a><span>Уксус и моющие средства не дезинфицируют; разрешены только 3 действующих вещества.</span></li>
+    <li><a href="https://m.imirante.com/noticias/brasil/2026/11/13/anvisa-alerta-uso-vinagre-desinfetar-alimentos" target="_blank" rel="noopener">imirante.com — Anvisa alerta uso de vinagre para desinfetar alimentos</a><span>Пересказ предупреждения Anvisa на португальском.</span></li>
+    <li><a href="https://periodicos.unicesumar.edu.br/index.php/saudpesq/article/download/1923/1385" target="_blank" rel="noopener">Saúde e Pesquisa (Unicesumar) — сравнение воды с мылом и гипохлорита натрия</a><span>Виноград, груша, яблоко, гуава, помидор, салат: гипохлорит эффективнее.</span></li>
+    <li><a href="https://periodicos.saude.sp.gov.br/BIAL/article/download/40005/37697/44789" target="_blank" rel="noopener">Bol Inst Adolfo Lutz, 2011 — Solução de hipoclorito de sódio na higienização de vegetais comestíveis</a><span>Гипохлорит нестабилен и может ослабнуть ещё до конца срока годности.</span></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2912590/" target="_blank" rel="noopener">PMC (NIH) — статья о дихлоризоцианурате натрия (NaDCC)</a><span>Срок хранения 5 лет, устойчивость к солнечному свету.</span></li>
+    <li><a href="https://consultaremedios.com.br/clor-in-salad-higienizador-bactericida-de-alimentos/p" target="_blank" rel="noopener">Consulta Remédios — Clor-In Salad</a><span>Состав, 1 таблетка на 2 л, около 15 минут, знак IBD.</span></li>
+  </ol>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p>Цены проверены 01.12.2026 на Amazon.com.br и iHerb Бразилия, без учёта доставки; могут меняться. Пересчёт в доллары — по курсу PTAX Центрального банка Бразилии на 30.11.2026: 1 $ = R$ 5,5501.</p>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Просмотр фото">
+  <button class="x" type="button" aria-label="Закрыть">×</button>
+  <button class="l" type="button" aria-label="Предыдущее фото">‹</button>
+  <figure><img src="" alt=""><figcaption></figcaption></figure>
+  <button class="r" type="button" aria-label="Следующее фото">›</button>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.car').forEach(function(car){
+    var track = car.querySelector('.track');
+    var slides = Array.prototype.slice.call(track.querySelectorAll('.slide'));
+    var n = slides.length;
+    var hint = document.createElement('span'); hint.className='zoomhint'; hint.textContent='Нажмите, чтобы увеличить'; car.appendChild(hint);
+    function idx(){ return Math.round(track.scrollLeft / Math.max(1, track.clientWidth)); }
+    function go(i){ i=(i+n)%n; track.scrollTo({left:i*track.clientWidth, behavior:'smooth'}); }
+    if (n > 1) {
+      var counter = document.createElement('span'); counter.className='counter'; car.appendChild(counter);
+      var prev = document.createElement('button'); prev.className='cbtn prev'; prev.type='button'; prev.setAttribute('aria-label','Предыдущее фото'); prev.textContent='‹';
+      var next = document.createElement('button'); next.className='cbtn next'; next.type='button'; next.setAttribute('aria-label','Следующее фото'); next.textContent='›';
+      car.appendChild(prev); car.appendChild(next);
+      var upd = function(){ counter.textContent=(idx()+1)+' / '+n; };
+      prev.addEventListener('click', function(){ go(idx()-1); });
+      next.addEventListener('click', function(){ go(idx()+1); });
+      track.addEventListener('scroll', function(){ window.requestAnimationFrame(upd); }, {passive:true});
+      track.tabIndex = 0;
+      track.addEventListener('keydown', function(e){ if(e.key==='ArrowLeft'){e.preventDefault();go(idx()-1);} if(e.key==='ArrowRight'){e.preventDefault();go(idx()+1);} });
+      upd();
+    }
+    slides.forEach(function(s,i){
+      var img=s.querySelector('img');
+      img.addEventListener('error', function(){ s.style.display='none'; });
+      s.addEventListener('click', function(){ openLb(slides.map(function(x){return x.querySelector('img');}), i, car.closest('.card').getAttribute('data-name')); });
+    });
+  });
+
+  var lb=document.getElementById('lb'), lbImg=lb.querySelector('img'), cap=lb.querySelector('figcaption');
+  var list=[], cur=0, title='', lastFocus=null;
+  function show(){ var im=list[cur]; lbImg.src=im.getAttribute('src'); lbImg.alt=im.alt; cap.textContent=title+' · '+(cur+1)+' / '+list.length; var many=list.length>1; lb.querySelector('.l').style.display=many?'':'none'; lb.querySelector('.r').style.display=many?'':'none'; }
+  function openLb(imgs,i,t){ list=imgs; cur=i; title=t||''; lastFocus=document.activeElement; show(); lb.classList.add('open'); document.body.style.overflow='hidden'; lb.querySelector('.x').focus(); }
+  function closeLb(){ lb.classList.remove('open'); document.body.style.overflow=''; if(lastFocus) lastFocus.focus(); }
+  function step(d){ cur=(cur+d+list.length)%list.length; show(); }
+  lb.querySelector('.x').addEventListener('click', closeLb);
+  lb.querySelector('.l').addEventListener('click', function(e){ e.stopPropagation(); step(-1); });
+  lb.querySelector('.r').addEventListener('click', function(e){ e.stopPropagation(); step(1); });
+  lb.addEventListener('click', function(e){ if(e.target===lb || e.target.tagName==='FIGURE') closeLb(); });
+  document.addEventListener('keydown', function(e){ if(!lb.classList.contains('open')) return; if(e.key==='Escape') closeLb(); if(e.key==='ArrowLeft') step(-1); if(e.key==='ArrowRight') step(1); });
+  var sx=null; lb.addEventListener('touchstart', function(e){ sx=e.touches[0].clientX; }, {passive:true});
+  lb.addEventListener('touchend', function(e){ if(sx===null) return; var dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>50) step(dx<0?1:-1); sx=null; });
+})();
+</script>
+
+<script type="module">
+// Framer Motion (motion): только hover/tap, видимость контента от него не зависит
+(async () => {
+  try {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const { animate } = await import("https://cdn.jsdelivr.net/npm/motion@11.11.17/+esm");
+    document.querySelectorAll('.btn, .cbtn, .toc a, a.pbox').forEach(el => {
+      el.addEventListener('pointerenter', () => animate(el, { scale: 1.03 }, { duration: .18 }));
+      el.addEventListener('pointerleave', () => animate(el, { scale: 1 }, { duration: .18 }));
+      el.addEventListener('pointerdown', () => animate(el, { scale: .96 }, { duration: .1 }));
+      el.addEventListener('pointerup', () => animate(el, { scale: 1.03 }, { duration: .12 }));
+    });
+    const st = document.querySelector('.sticker');
+    if (st) {
+      st.addEventListener('pointerenter', () => animate(st, { rotate: [7, -5, 4, 7], scale: [1, 1.08, 1] }, { duration: .7 }));
+      st.addEventListener('pointerdown', () => animate(st, { rotate: [7, -8, 7], scale: [1, 1.12, 1] }, { duration: .5 }));
+    }
+  } catch (e) { /* без анимаций страница работает так же */ }
+})();
+</script>
+</body>
+</html>
